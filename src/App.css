@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@font-face {
+  font-family: 'fontWlid';
+  src: url('src/assets/fonts/wlid.ttf') format('woff2');
+}
+@font-face {
+  font-family: 'fontspace';
+  src: url('src/assets/fonts/space.ttf') format('woff2');
+}
+
+.responsive-heading {
+  font-size: 3rem; /* text-3xl for mobile */
+}
+
+@media (min-width: 640px) {
+  .responsive-heading {
+    font-size: 4rem; /* sm:text-4xl */
+  }
+}
+
+@media (min-width: 768px) {
+  .responsive-heading {
+    font-size: 4.5rem; /* md:text-5xl */
+  }
+}
+
+@media (min-width: 1024px) {
+  .responsive-heading {
+    font-size: 4.75rem; /* lg:text-8xl */
+  }
+}
+
+@media (min-width: 1280px) {
+  .responsive-heading {
+    font-size: 5rem; /* xl:text-9xl */
+  }
+}
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: #eddaba;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
